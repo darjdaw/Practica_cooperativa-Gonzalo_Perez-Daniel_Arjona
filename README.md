@@ -19,7 +19,7 @@ plantilla común.
 
 | Integrante | Usuario GitHub | Slice o responsabilidad |
 |---|---|---|
-| Integrante 1 | `@usuario` | HTTP / traza |
+| Integrante 1 | `@darjdaw` | HTTP / traza |
 | Integrante 2 | `@usuario` | Endpoint y prueba TDD |
 | Integrante 3 | `@usuario` | Seguridad o error controlado |
 | Integrante 4 (si procede) | `@usuario` | Integración, documentación y apoyo |
