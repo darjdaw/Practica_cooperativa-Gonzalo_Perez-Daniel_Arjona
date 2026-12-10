@@ -1,7 +1,8 @@
 # Slice HTTP / traza
 
-**Responsable:** @darjdaw
-**Revisado por:** @gonprz
+- **Responsable:** @darjdaw
+
+- **Revisado por:** @gonprz
 
 | Elemento          | Versión                                        |
 | ----------------- | ---------------------------------------------- |
