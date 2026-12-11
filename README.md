@@ -20,7 +20,7 @@ plantilla común.
 | Integrante | Usuario GitHub | Slice o responsabilidad |
 |---|---|---|
 | Integrante 1 | `@darjdaw` | HTTP / traza |
-| Integrante 2 | `@usuario` | Endpoint y prueba TDD |
+| Integrante 2 | `@gonprz` | Endpoint y prueba TDD |
 | Integrante 3 | `@usuario` | Seguridad o error controlado |
 | Integrante 4 (si procede) | `@usuario` | Integración, documentación y apoyo |
 
@@ -60,6 +60,34 @@ aplicación: confirma que el entorno y las pruebas de partida funcionan.
   no por un error de compilación.
 - Añadir el cambio mínimo y volver a ejecutar `./mvnw test`.
 - Conservar evidencia textual breve del paso rojo y del paso verde.
+
+#### Evidencia TDD
+
+**Paso rojo** — el test nuevo falla porque la ruta `/api/info` no existe (404),
+pero compila:
+
+```
+[INFO] Tests run: 4, Failures: 1, Errors: 0, Skipped: 0
+[ERROR]   HelloControllerTest.reportsInfo:45 Status expected:<200> but was:<404>
+[INFO] BUILD FAILURE
+```
+
+**Paso verde** — tras añadir el endpoint mínimo en `HelloController`, todos
+los tests pasan:
+
+```
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+```
+
+Endpoint implementado:
+
+```java
+@GetMapping("/api/info")
+Map<String, String> info() {
+    return Map.of("application", "hello-server", "purpose", "observe-server-execution");
+}
+```
 
 ### Slice seguridad/error
 
